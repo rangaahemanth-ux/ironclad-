@@ -1,0 +1,22 @@
+# Sensitive Files
+# Only the following are just examples of patterns to ignore:
+
+# Ignore environment variables
+.env
+
+# Ignore log files
+*.log
+
+# Ignore temp files
+*.tmp
+
+# Ignore compiled files
+*.class
+*.o
+
+# Ignore IDE specific files
+*.idea/
+*.vscode/
+
+# Ignore secret files
+secrets.yml
